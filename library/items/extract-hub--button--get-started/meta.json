@@ -1,0 +1,17 @@
+{
+  "id": "button--get-started",
+  "cloneSlug": "extract-hub",
+  "sourceUrl": null,
+  "category": "ui",
+  "type": "button",
+  "label": "Buttons",
+  "taxonomyId": "button",
+  "confidence": "high",
+  "preview": {
+    "entry": "preview.html"
+  },
+  "assets": [],
+  "extractedAt": "2026-07-19T06:47:53.029Z",
+  "schemaVersion": 1,
+  "notes": ""
+}

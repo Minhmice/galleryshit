@@ -1,0 +1,779 @@
+{
+  "version": 2,
+  "entries": [
+    {
+      "id": "featured",
+      "label": "Featured",
+      "taxonomy": "top",
+      "taxonomyId": "featured",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/featured/preview.html"
+    },
+    {
+      "id": "newest",
+      "label": "Newest",
+      "taxonomy": "top",
+      "taxonomyId": "newest",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/newest/preview.html"
+    },
+    {
+      "id": "top-authors",
+      "label": "Top Authors",
+      "taxonomy": "top",
+      "taxonomyId": "top-authors",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/top-authors/preview.html"
+    },
+    {
+      "id": "announcement",
+      "label": "Announcements",
+      "taxonomy": "marketing",
+      "taxonomyId": "announcement",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/announcement/preview.html"
+    },
+    {
+      "id": "ascii",
+      "label": "ASCII Art",
+      "taxonomy": "marketing",
+      "taxonomyId": "ascii",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/ascii/preview.html"
+    },
+    {
+      "id": "background",
+      "label": "Backgrounds",
+      "taxonomy": "marketing",
+      "taxonomyId": "background",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/background/preview.html"
+    },
+    {
+      "id": "border",
+      "label": "Borders",
+      "taxonomy": "marketing",
+      "taxonomyId": "border",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/border/preview.html"
+    },
+    {
+      "id": "cta",
+      "label": "Calls to Action",
+      "taxonomy": "marketing",
+      "taxonomyId": "cta",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/cta/preview.html"
+    },
+    {
+      "id": "clients",
+      "label": "Clients",
+      "taxonomy": "marketing",
+      "taxonomyId": "clients",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/clients/preview.html"
+    },
+    {
+      "id": "comparison",
+      "label": "Comparisons",
+      "taxonomy": "marketing",
+      "taxonomyId": "comparison",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/comparison/preview.html"
+    },
+    {
+      "id": "dock",
+      "label": "Docks",
+      "taxonomy": "marketing",
+      "taxonomyId": "dock",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/dock/preview.html"
+    },
+    {
+      "id": "faq",
+      "label": "FAQs",
+      "taxonomy": "marketing",
+      "taxonomyId": "faq",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/faq/preview.html"
+    },
+    {
+      "id": "features",
+      "label": "Features",
+      "taxonomy": "marketing",
+      "taxonomyId": "features",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/features/preview.html"
+    },
+    {
+      "id": "footer",
+      "label": "Footers",
+      "taxonomy": "marketing",
+      "taxonomyId": "footer",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/footer/preview.html"
+    },
+    {
+      "id": "gallery",
+      "label": "Galleries",
+      "taxonomy": "marketing",
+      "taxonomyId": "gallery",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/gallery/preview.html"
+    },
+    {
+      "id": "gradients",
+      "label": "Gradients",
+      "taxonomy": "marketing",
+      "taxonomyId": "gradients",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/gradients/preview.html"
+    },
+    {
+      "id": "hero",
+      "label": "Heroes",
+      "taxonomy": "marketing",
+      "taxonomyId": "hero",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/hero/preview.html"
+    },
+    {
+      "id": "hook",
+      "label": "Hooks",
+      "taxonomy": "marketing",
+      "taxonomyId": "hook",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/hook/preview.html"
+    },
+    {
+      "id": "image",
+      "label": "Images",
+      "taxonomy": "marketing",
+      "taxonomyId": "image",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/image/preview.html"
+    },
+    {
+      "id": "map",
+      "label": "Maps",
+      "taxonomy": "marketing",
+      "taxonomyId": "map",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/map/preview.html"
+    },
+    {
+      "id": "marquee",
+      "label": "Marquees",
+      "taxonomy": "marketing",
+      "taxonomyId": "marquee",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/marquee/preview.html"
+    },
+    {
+      "id": "navigation-menu",
+      "label": "Navigation Menus",
+      "taxonomy": "marketing",
+      "taxonomyId": "navigation-menu",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/navigation-menu/preview.html"
+    },
+    {
+      "id": "pricing-section",
+      "label": "Pricing Sections",
+      "taxonomy": "marketing",
+      "taxonomyId": "pricing-section",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/pricing-section/preview.html"
+    },
+    {
+      "id": "scroll-area",
+      "label": "Scroll Areas",
+      "taxonomy": "marketing",
+      "taxonomyId": "scroll-area",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/scroll-area/preview.html"
+    },
+    {
+      "id": "shaders",
+      "label": "Shaders",
+      "taxonomy": "marketing",
+      "taxonomyId": "shaders",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/shaders/preview.html"
+    },
+    {
+      "id": "stat",
+      "label": "Stats & KPIs",
+      "taxonomy": "marketing",
+      "taxonomyId": "stat",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/stat/preview.html"
+    },
+    {
+      "id": "steps",
+      "label": "Steppers",
+      "taxonomy": "marketing",
+      "taxonomyId": "steps",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/steps/preview.html"
+    },
+    {
+      "id": "team",
+      "label": "Team Sections",
+      "taxonomy": "marketing",
+      "taxonomyId": "team",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/team/preview.html"
+    },
+    {
+      "id": "testimonials",
+      "label": "Testimonials",
+      "taxonomy": "marketing",
+      "taxonomyId": "testimonials",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/testimonials/preview.html"
+    },
+    {
+      "id": "text",
+      "label": "Texts",
+      "taxonomy": "marketing",
+      "taxonomyId": "text",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/text/preview.html"
+    },
+    {
+      "id": "timeline",
+      "label": "Timelines",
+      "taxonomy": "marketing",
+      "taxonomyId": "timeline",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/timeline/preview.html"
+    },
+    {
+      "id": "video",
+      "label": "Videos",
+      "taxonomy": "marketing",
+      "taxonomyId": "video",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/video/preview.html"
+    },
+    {
+      "id": "accordion",
+      "label": "Accordions",
+      "taxonomy": "ui",
+      "taxonomyId": "accordion",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/accordion/preview.html"
+    },
+    {
+      "id": "ai-chat",
+      "label": "AI Chats",
+      "taxonomy": "ui",
+      "taxonomyId": "ai-chat",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/ai-chat/preview.html"
+    },
+    {
+      "id": "alert",
+      "label": "Alerts",
+      "taxonomy": "ui",
+      "taxonomyId": "alert",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/alert/preview.html"
+    },
+    {
+      "id": "avatar",
+      "label": "Avatars",
+      "taxonomy": "ui",
+      "taxonomyId": "avatar",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/avatar/preview.html"
+    },
+    {
+      "id": "badge",
+      "label": "Badges",
+      "taxonomy": "ui",
+      "taxonomyId": "badge",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/badge/preview.html"
+    },
+    {
+      "id": "button",
+      "label": "Buttons",
+      "taxonomy": "ui",
+      "taxonomyId": "button",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/button/preview.html"
+    },
+    {
+      "id": "calendar",
+      "label": "Calendars",
+      "taxonomy": "ui",
+      "taxonomyId": "calendar",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/calendar/preview.html"
+    },
+    {
+      "id": "card",
+      "label": "Cards",
+      "taxonomy": "ui",
+      "taxonomyId": "card",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/card/preview.html"
+    },
+    {
+      "id": "carousel",
+      "label": "Carousels",
+      "taxonomy": "ui",
+      "taxonomyId": "carousel",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/carousel/preview.html"
+    },
+    {
+      "id": "data-visualization",
+      "label": "Charts & Data Viz",
+      "taxonomy": "ui",
+      "taxonomyId": "data-visualization",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/data-visualization/preview.html"
+    },
+    {
+      "id": "checkbox",
+      "label": "Checkboxes",
+      "taxonomy": "ui",
+      "taxonomyId": "checkbox",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/checkbox/preview.html"
+    },
+    {
+      "id": "cursor",
+      "label": "Cursors",
+      "taxonomy": "ui",
+      "taxonomyId": "cursor",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/cursor/preview.html"
+    },
+    {
+      "id": "dashboard",
+      "label": "Dashboards",
+      "taxonomy": "ui",
+      "taxonomyId": "dashboard",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/dashboard/preview.html"
+    },
+    {
+      "id": "date-picker",
+      "label": "Date Pickers",
+      "taxonomy": "ui",
+      "taxonomyId": "date-picker",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/date-picker/preview.html"
+    },
+    {
+      "id": "modal",
+      "label": "Dialogs / Modals",
+      "taxonomy": "ui",
+      "taxonomyId": "modal",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/modal/preview.html"
+    },
+    {
+      "id": "dropdown",
+      "label": "Dropdowns",
+      "taxonomy": "ui",
+      "taxonomyId": "dropdown",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/dropdown/preview.html"
+    },
+    {
+      "id": "empty-state",
+      "label": "Empty States",
+      "taxonomy": "ui",
+      "taxonomyId": "empty-state",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/empty-state/preview.html"
+    },
+    {
+      "id": "file-tree",
+      "label": "File Trees",
+      "taxonomy": "ui",
+      "taxonomyId": "file-tree",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/file-tree/preview.html"
+    },
+    {
+      "id": "upload-download",
+      "label": "File Uploads",
+      "taxonomy": "ui",
+      "taxonomyId": "upload-download",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/upload-download/preview.html"
+    },
+    {
+      "id": "form",
+      "label": "Forms",
+      "taxonomy": "ui",
+      "taxonomyId": "form",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/form/preview.html"
+    },
+    {
+      "id": "globe",
+      "label": "Globes",
+      "taxonomy": "ui",
+      "taxonomyId": "globe",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/globe/preview.html"
+    },
+    {
+      "id": "grid",
+      "label": "Grids & Bento",
+      "taxonomy": "ui",
+      "taxonomyId": "grid",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/grid/preview.html"
+    },
+    {
+      "id": "icon",
+      "label": "Icons",
+      "taxonomy": "ui",
+      "taxonomyId": "icon",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/icon/preview.html"
+    },
+    {
+      "id": "input",
+      "label": "Inputs",
+      "taxonomy": "ui",
+      "taxonomyId": "input",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/input/preview.html"
+    },
+    {
+      "id": "link",
+      "label": "Links",
+      "taxonomy": "ui",
+      "taxonomyId": "link",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/link/preview.html"
+    },
+    {
+      "id": "list",
+      "label": "Lists",
+      "taxonomy": "ui",
+      "taxonomyId": "list",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/list/preview.html"
+    },
+    {
+      "id": "menu",
+      "label": "Menus",
+      "taxonomy": "ui",
+      "taxonomyId": "menu",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/menu/preview.html"
+    },
+    {
+      "id": "notification",
+      "label": "Notifications",
+      "taxonomy": "ui",
+      "taxonomyId": "notification",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/notification/preview.html"
+    },
+    {
+      "id": "number",
+      "label": "Numbers",
+      "taxonomy": "ui",
+      "taxonomyId": "number",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/number/preview.html"
+    },
+    {
+      "id": "onboarding",
+      "label": "Onboarding",
+      "taxonomy": "ui",
+      "taxonomyId": "onboarding",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/onboarding/preview.html"
+    },
+    {
+      "id": "pagination",
+      "label": "Paginations",
+      "taxonomy": "ui",
+      "taxonomyId": "pagination",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/pagination/preview.html"
+    },
+    {
+      "id": "popover",
+      "label": "Popovers",
+      "taxonomy": "ui",
+      "taxonomyId": "popover",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/popover/preview.html"
+    },
+    {
+      "id": "profile",
+      "label": "Profiles",
+      "taxonomy": "ui",
+      "taxonomyId": "profile",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/profile/preview.html"
+    },
+    {
+      "id": "progress",
+      "label": "Progress",
+      "taxonomy": "ui",
+      "taxonomyId": "progress",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/progress/preview.html"
+    },
+    {
+      "id": "radio-group",
+      "label": "Radio Groups",
+      "taxonomy": "ui",
+      "taxonomyId": "radio-group",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/radio-group/preview.html"
+    },
+    {
+      "id": "search",
+      "label": "Search Bars",
+      "taxonomy": "ui",
+      "taxonomyId": "search",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/search/preview.html"
+    },
+    {
+      "id": "select",
+      "label": "Selects",
+      "taxonomy": "ui",
+      "taxonomyId": "select",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/select/preview.html"
+    },
+    {
+      "id": "sidebar",
+      "label": "Sidebars",
+      "taxonomy": "ui",
+      "taxonomyId": "sidebar",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/sidebar/preview.html"
+    },
+    {
+      "id": "sign-in",
+      "label": "Sign Ins",
+      "taxonomy": "ui",
+      "taxonomyId": "sign-in",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/sign-in/preview.html"
+    },
+    {
+      "id": "sign-up",
+      "label": "Sign ups",
+      "taxonomy": "ui",
+      "taxonomyId": "sign-up",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/sign-up/preview.html"
+    },
+    {
+      "id": "slider",
+      "label": "Sliders",
+      "taxonomy": "ui",
+      "taxonomyId": "slider",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/slider/preview.html"
+    },
+    {
+      "id": "spinner",
+      "label": "Spinner Loaders",
+      "taxonomy": "ui",
+      "taxonomyId": "spinner",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/spinner/preview.html"
+    },
+    {
+      "id": "table",
+      "label": "Tables",
+      "taxonomy": "ui",
+      "taxonomyId": "table",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/table/preview.html"
+    },
+    {
+      "id": "tabs",
+      "label": "Tabs",
+      "taxonomy": "ui",
+      "taxonomyId": "tabs",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/tabs/preview.html"
+    },
+    {
+      "id": "chip",
+      "label": "Tags",
+      "taxonomy": "ui",
+      "taxonomyId": "chip",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/chip/preview.html"
+    },
+    {
+      "id": "textarea",
+      "label": "Text Areas",
+      "taxonomy": "ui",
+      "taxonomyId": "textarea",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/textarea/preview.html"
+    },
+    {
+      "id": "toast",
+      "label": "Toasts",
+      "taxonomy": "ui",
+      "taxonomyId": "toast",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/toast/preview.html"
+    },
+    {
+      "id": "toggle",
+      "label": "Toggles",
+      "taxonomy": "ui",
+      "taxonomyId": "toggle",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/toggle/preview.html"
+    },
+    {
+      "id": "tooltip",
+      "label": "Tooltips",
+      "taxonomy": "ui",
+      "taxonomyId": "tooltip",
+      "source": "fixture",
+      "cloneSlug": null,
+      "path": "library/fixtures/tooltip/preview.html"
+    },
+    {
+      "id": "extract-hub--header",
+      "label": "header",
+      "taxonomy": "needs-review",
+      "taxonomyId": null,
+      "source": "extract",
+      "cloneSlug": "extract-hub",
+      "path": "library/items/extract-hub--header/preview.html"
+    },
+    {
+      "id": "extract-hub--button--get-started",
+      "label": "Buttons",
+      "taxonomy": "ui",
+      "taxonomyId": "button",
+      "source": "extract",
+      "cloneSlug": "extract-hub",
+      "path": "library/items/extract-hub--button--get-started/preview.html"
+    },
+    {
+      "id": "extract-hub--hero--hero",
+      "label": "Heroes",
+      "taxonomy": "marketing",
+      "taxonomyId": "hero",
+      "source": "extract",
+      "cloneSlug": "extract-hub",
+      "path": "library/items/extract-hub--hero--hero/preview.html"
+    },
+    {
+      "id": "extract-hub--ambiguous-mashup",
+      "label": "ambiguous-mashup",
+      "taxonomy": "needs-review",
+      "taxonomyId": null,
+      "source": "extract",
+      "cloneSlug": "extract-hub",
+      "path": "library/items/extract-hub--ambiguous-mashup/preview.html"
+    },
+    {
+      "id": "extract-hub--navigation-menu--primary",
+      "label": "Navigation Menus",
+      "taxonomy": "marketing",
+      "taxonomyId": "navigation-menu",
+      "source": "extract",
+      "cloneSlug": "extract-hub",
+      "path": "library/items/extract-hub--navigation-menu--primary/preview.html"
+    }
+  ]
+}

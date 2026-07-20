@@ -1,0 +1,17 @@
+{
+  "id": "navigation-menu--primary",
+  "cloneSlug": "extract-hub",
+  "sourceUrl": null,
+  "category": "marketing",
+  "type": "navigation-menu",
+  "label": "Navigation Menus",
+  "taxonomyId": "navigation-menu",
+  "confidence": "high",
+  "preview": {
+    "entry": "preview.html"
+  },
+  "assets": [],
+  "extractedAt": "2026-07-19T06:47:53.021Z",
+  "schemaVersion": 1,
+  "notes": ""
+}

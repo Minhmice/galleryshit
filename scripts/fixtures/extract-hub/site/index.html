@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Extract Fixture Hub</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 0;
+      }
+      .site-nav {
+        display: flex;
+        gap: 1rem;
+        padding: 1rem 1.5rem;
+        background: #1a1a1c;
+        color: #f4f4f5;
+      }
+      .site-nav a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .hero {
+        padding: 4rem 1.5rem;
+        background: #262626;
+        color: #f4f4f5;
+      }
+      .hero h1 {
+        margin: 0 0 0.75rem;
+        font-size: 2rem;
+      }
+      .primary-cta {
+        display: inline-block;
+        margin-top: 1rem;
+        padding: 0.75rem 1.25rem;
+        border: 0;
+        border-radius: 6px;
+        background: #eab308;
+        color: #161618;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      /* Intentional composite soup — competing card + button + nav-ish signals */
+      .card-button-nav-mashup {
+        margin: 2rem 1.5rem;
+        padding: 1.25rem;
+        border: 1px dashed #71717a;
+        color: #18181b;
+      }
+      .card-button-nav-mashup .composite-links {
+        display: flex;
+        gap: 0.75rem;
+        list-style: none;
+        padding: 0;
+        margin: 0.75rem 0 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/docs">Docs</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="hero">
+        <h1>Build faster with typed components</h1>
+        <p>Offline mirror fixture for extract-components smoke.</p>
+        <img
+          src="/assets/sample.png"
+          alt="Sample asset for rewrite proof"
+          width="64"
+          height="64"
+        />
+        <button type="button" class="primary-cta" role="button">
+          Get started
+        </button>
+      </section>
+      <section
+        id="ambiguous-mashup"
+        class="card-button-nav-mashup"
+        data-extract="ambiguous"
+        aria-label="Composite promotion mashup"
+      >
+        <p class="composite-kicker">Limited offer panel</p>
+        <p>
+          Intentionally ambiguous composite: card chrome, button-ish action, and
+          nav-like quick links without a single dominant landmark.
+        </p>
+        <a class="composite-action" href="/signup">Continue</a>
+        <ul class="composite-links">
+          <li><a href="/a">Alpha</a></li>
+          <li><a href="/b">Beta</a></li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

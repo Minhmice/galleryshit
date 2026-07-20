@@ -1,0 +1,13 @@
+{
+  "name": "claude-skill-web-clone-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Isolated deps for skill/CLI scripts (cheerio, zod, commander). Do not add these to the Next root package.json.",
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "commander": "^15.0.0",
+    "fast-glob": "^3.3.3",
+    "zod": "^4.4.3"
+  }
+}

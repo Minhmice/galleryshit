@@ -1,0 +1,17 @@
+{
+  "id": "header",
+  "cloneSlug": "extract-hub",
+  "sourceUrl": null,
+  "category": "needs-review",
+  "type": "untyped",
+  "label": "header",
+  "taxonomyId": null,
+  "confidence": "low",
+  "preview": {
+    "entry": "preview.html"
+  },
+  "assets": [],
+  "extractedAt": "2026-07-19T06:47:53.026Z",
+  "schemaVersion": 1,
+  "notes": "No known taxonomy match for header (header    )"
+}

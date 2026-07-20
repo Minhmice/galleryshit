@@ -1,0 +1,19 @@
+{
+  "id": "hero--hero",
+  "cloneSlug": "extract-hub",
+  "sourceUrl": null,
+  "category": "marketing",
+  "type": "hero",
+  "label": "Heroes",
+  "taxonomyId": "hero",
+  "confidence": "high",
+  "preview": {
+    "entry": "preview.html"
+  },
+  "assets": [
+    "assets/sample-d2b7b6cf9b.png"
+  ],
+  "extractedAt": "2026-07-19T06:47:53.035Z",
+  "schemaVersion": 1,
+  "notes": ""
+}

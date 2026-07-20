@@ -1,0 +1,13 @@
+body {
+        font-family: system-ui, sans-serif;
+        margin: 0;}
+.primary-cta {
+        display: inline-block;
+        margin-top: 1rem;
+        padding: 0.75rem 1.25rem;
+        border: 0;
+        border-radius: 6px;
+        background: #eab308;
+        color: #161618;
+        font-weight: 600;
+        cursor: pointer;}

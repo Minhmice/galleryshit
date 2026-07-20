@@ -1,0 +1,56 @@
+/* extract-owned chrome — do not apply to harvested body styles */
+.extract-needs-review-placard {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0 0 16px;
+  border: 1px solid oklch(0.75 0.12 75);
+  background: oklch(0.213 0 0);
+  color: oklch(0.968 0.001 286.375);
+}
+.extract-needs-review-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  padding: 8px 16px;
+  border-bottom: 1px solid oklch(0.75 0.12 75 / 0.45);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+.extract-needs-review-title {
+  font-weight: 600;
+  color: oklch(0.75 0.12 75);
+}
+.extract-needs-review-conf {
+  margin-left: auto;
+  color: oklch(0.623 0 0);
+}
+.extract-needs-review-body {
+  margin: 0;
+  padding: 12px 16px 16px;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: oklch(0.623 0 0);
+}
+.extract-needs-review-body code {
+  font-size: 0.92em;
+  color: oklch(0.968 0.001 286.375);
+}
+
+body {
+        font-family: system-ui, sans-serif;
+        margin: 0;}
+/* Intentional composite soup — competing card + button + nav-ish signals */
+      .card-button-nav-mashup {
+        margin: 2rem 1.5rem;
+        padding: 1.25rem;
+        border: 1px dashed #71717a;
+        color: #18181b;}
+.card-button-nav-mashup .composite-links {
+        display: flex;
+        gap: 0.75rem;
+        list-style: none;
+        padding: 0;
+        margin: 0.75rem 0 0;}

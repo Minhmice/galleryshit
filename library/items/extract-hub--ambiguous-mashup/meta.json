@@ -1,0 +1,17 @@
+{
+  "id": "ambiguous-mashup",
+  "cloneSlug": "extract-hub",
+  "sourceUrl": null,
+  "category": "needs-review",
+  "type": "untyped",
+  "label": "ambiguous-mashup",
+  "taxonomyId": null,
+  "confidence": "low",
+  "preview": {
+    "entry": "preview.html"
+  },
+  "assets": [],
+  "extractedAt": "2026-07-19T06:47:53.038Z",
+  "schemaVersion": 1,
+  "notes": "Explicit ambiguous/mashup region — competing card/button/nav-like signals; refuse force-fit taxonomy"
+}

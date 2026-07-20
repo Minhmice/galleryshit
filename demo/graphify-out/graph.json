@@ -1,0 +1,242 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "vite.config.ts",
+      "file_type": "code",
+      "source_file": "vite.config.ts",
+      "source_location": "L1",
+      "id": "vite_config",
+      "community": 3
+    },
+    {
+      "label": "App.tsx",
+      "file_type": "code",
+      "source_file": "src\\App.tsx",
+      "source_location": "L1",
+      "id": "app",
+      "community": 4
+    },
+    {
+      "label": "main.tsx",
+      "file_type": "code",
+      "source_file": "src\\main.tsx",
+      "source_location": "L1",
+      "id": "main",
+      "community": 5
+    },
+    {
+      "label": "index.tsx",
+      "file_type": "code",
+      "source_file": "src\\components\\sidebar-section\\index.tsx",
+      "source_location": "L1",
+      "id": "index",
+      "community": 0
+    },
+    {
+      "label": "SidebarCategoryItem()",
+      "file_type": "code",
+      "source_file": "src\\components\\sidebar-category-item\\index.tsx",
+      "source_location": "L11",
+      "id": "index_sidebarcategoryitem",
+      "community": 0
+    },
+    {
+      "label": "SidebarLogo()",
+      "file_type": "code",
+      "source_file": "src\\components\\sidebar-logo\\index.tsx",
+      "source_location": "L9",
+      "id": "index_sidebarlogo",
+      "community": 0
+    },
+    {
+      "label": "SidebarNavItem()",
+      "file_type": "code",
+      "source_file": "src\\components\\sidebar-nav-item\\index.tsx",
+      "source_location": "L15",
+      "id": "index_sidebarnavitem",
+      "community": 0
+    },
+    {
+      "label": "SidebarSearch()",
+      "file_type": "code",
+      "source_file": "src\\components\\sidebar-search\\index.tsx",
+      "source_location": "L11",
+      "id": "index_sidebarsearch",
+      "community": 0
+    },
+    {
+      "label": "SidebarSection()",
+      "file_type": "code",
+      "source_file": "src\\components\\sidebar-section\\index.tsx",
+      "source_location": "L10",
+      "id": "index_sidebarsection",
+      "community": 0
+    },
+    {
+      "label": "categories.ts",
+      "file_type": "code",
+      "source_file": "src\\data\\categories.ts",
+      "source_location": "L1",
+      "id": "categories",
+      "community": 0
+    },
+    {
+      "label": "cn.ts",
+      "file_type": "code",
+      "source_file": "src\\lib\\cn.ts",
+      "source_location": "L1",
+      "id": "cn",
+      "community": 1
+    },
+    {
+      "label": "cn()",
+      "file_type": "code",
+      "source_file": "src\\lib\\cn.ts",
+      "source_location": "L3",
+      "id": "cn_cn",
+      "community": 1
+    },
+    {
+      "label": "icons.ts",
+      "file_type": "code",
+      "source_file": "src\\lib\\icons.ts",
+      "source_location": "L1",
+      "id": "icons",
+      "community": 2
+    },
+    {
+      "label": "getCategoryIcon()",
+      "file_type": "code",
+      "source_file": "src\\lib\\icons.ts",
+      "source_location": "L153",
+      "id": "icons_getcategoryicon",
+      "community": 2
+    }
+  ],
+  "links": [
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\sidebar-category-item\\index.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "index",
+      "_tgt": "categories",
+      "source": "index",
+      "target": "categories",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\sidebar-category-item\\index.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_src": "index",
+      "_tgt": "icons",
+      "source": "index",
+      "target": "icons",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\sidebar-section\\index.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_src": "index",
+      "_tgt": "cn",
+      "source": "index",
+      "target": "cn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\sidebar-category-item\\index.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "index",
+      "_tgt": "index_sidebarcategoryitem",
+      "source": "index",
+      "target": "index_sidebarcategoryitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\sidebar-logo\\index.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_src": "index",
+      "_tgt": "index_sidebarlogo",
+      "source": "index",
+      "target": "index_sidebarlogo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\sidebar-nav-item\\index.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_src": "index",
+      "_tgt": "index_sidebarnavitem",
+      "source": "index",
+      "target": "index_sidebarnavitem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\sidebar-search\\index.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_src": "index",
+      "_tgt": "index_sidebarsearch",
+      "source": "index",
+      "target": "index_sidebarsearch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\components\\sidebar-section\\index.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_src": "index",
+      "_tgt": "index_sidebarsection",
+      "source": "index",
+      "target": "index_sidebarsection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\lib\\cn.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_src": "cn",
+      "_tgt": "cn_cn",
+      "source": "cn",
+      "target": "cn_cn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src\\lib\\icons.ts",
+      "source_location": "L153",
+      "weight": 1.0,
+      "_src": "icons",
+      "_tgt": "icons_getcategoryicon",
+      "source": "icons",
+      "target": "icons_getcategoryicon",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "ids": [
+    "featured",
+    "newest",
+    "top-authors",
+    "announcement",
+    "ascii",
+    "background",
+    "border",
+    "cta",
+    "clients",
+    "comparison",
+    "dock",
+    "faq",
+    "features",
+    "footer",
+    "gallery",
+    "gradients",
+    "hero",
+    "hook",
+    "image",
+    "map",
+    "marquee",
+    "navigation-menu",
+    "pricing-section",
+    "scroll-area",
+    "shaders",
+    "stat",
+    "steps",
+    "team",
+    "testimonials",
+    "text",
+    "timeline",
+    "video",
+    "accordion",
+    "ai-chat",
+    "alert",
+    "avatar",
+    "badge",
+    "button",
+    "calendar",
+    "card",
+    "carousel",
+    "data-visualization",
+    "checkbox",
+    "cursor",
+    "dashboard",
+    "date-picker",
+    "modal",
+    "dropdown",
+    "empty-state",
+    "file-tree",
+    "upload-download",
+    "form",
+    "globe",
+    "grid",
+    "icon",
+    "input",
+    "link",
+    "list",
+    "menu",
+    "notification",
+    "number",
+    "onboarding",
+    "pagination",
+    "popover",
+    "profile",
+    "progress",
+    "radio-group",
+    "search",
+    "select",
+    "sidebar",
+    "sign-in",
+    "sign-up",
+    "slider",
+    "spinner",
+    "table",
+    "tabs",
+    "chip",
+    "textarea",
+    "toast",
+    "toggle",
+    "tooltip"
+  ],
+  "byId": {
+    "featured": {
+      "label": "Featured",
+      "bucket": "top"
+    },
+    "newest": {
+      "label": "Newest",
+      "bucket": "top"
+    },
+    "top-authors": {
+      "label": "Top Authors",
+      "bucket": "top"
+    },
+    "announcement": {
+      "label": "Announcements",
+      "bucket": "marketing"
+    },
+    "ascii": {
+      "label": "ASCII Art",
+      "bucket": "marketing"
+    },
+    "background": {
+      "label": "Backgrounds",
+      "bucket": "marketing"
+    },
+    "border": {
+      "label": "Borders",
+      "bucket": "marketing"
+    },
+    "cta": {
+      "label": "Calls to Action",
+      "bucket": "marketing"
+    },
+    "clients": {
+      "label": "Clients",
+      "bucket": "marketing"
+    },
+    "comparison": {
+      "label": "Comparisons",
+      "bucket": "marketing"
+    },
+    "dock": {
+      "label": "Docks",
+      "bucket": "marketing"
+    },
+    "faq": {
+      "label": "FAQs",
+      "bucket": "marketing"
+    },
+    "features": {
+      "label": "Features",
+      "bucket": "marketing"
+    },
+    "footer": {
+      "label": "Footers",
+      "bucket": "marketing"
+    },
+    "gallery": {
+      "label": "Galleries",
+      "bucket": "marketing"
+    },
+    "gradients": {
+      "label": "Gradients",
+      "bucket": "marketing"
+    },
+    "hero": {
+      "label": "Heroes",
+      "bucket": "marketing"
+    },
+    "hook": {
+      "label": "Hooks",
+      "bucket": "marketing"
+    },
+    "image": {
+      "label": "Images",
+      "bucket": "marketing"
+    },
+    "map": {
+      "label": "Maps",
+      "bucket": "marketing"
+    },
+    "marquee": {
+      "label": "Marquees",
+      "bucket": "marketing"
+    },
+    "navigation-menu": {
+      "label": "Navigation Menus",
+      "bucket": "marketing"
+    },
+    "pricing-section": {
+      "label": "Pricing Sections",
+      "bucket": "marketing"
+    },
+    "scroll-area": {
+      "label": "Scroll Areas",
+      "bucket": "marketing"
+    },
+    "shaders": {
+      "label": "Shaders",
+      "bucket": "marketing"
+    },
+    "stat": {
+      "label": "Stats & KPIs",
+      "bucket": "marketing"
+    },
+    "steps": {
+      "label": "Steppers",
+      "bucket": "marketing"
+    },
+    "team": {
+      "label": "Team Sections",
+      "bucket": "marketing"
+    },
+    "testimonials": {
+      "label": "Testimonials",
+      "bucket": "marketing"
+    },
+    "text": {
+      "label": "Texts",
+      "bucket": "marketing"
+    },
+    "timeline": {
+      "label": "Timelines",
+      "bucket": "marketing"
+    },
+    "video": {
+      "label": "Videos",
+      "bucket": "marketing"
+    },
+    "accordion": {
+      "label": "Accordions",
+      "bucket": "ui"
+    },
+    "ai-chat": {
+      "label": "AI Chats",
+      "bucket": "ui"
+    },
+    "alert": {
+      "label": "Alerts",
+      "bucket": "ui"
+    },
+    "avatar": {
+      "label": "Avatars",
+      "bucket": "ui"
+    },
+    "badge": {
+      "label": "Badges",
+      "bucket": "ui"
+    },
+    "button": {
+      "label": "Buttons",
+      "bucket": "ui"
+    },
+    "calendar": {
+      "label": "Calendars",
+      "bucket": "ui"
+    },
+    "card": {
+      "label": "Cards",
+      "bucket": "ui"
+    },
+    "carousel": {
+      "label": "Carousels",
+      "bucket": "ui"
+    },
+    "data-visualization": {
+      "label": "Charts & Data Viz",
+      "bucket": "ui"
+    },
+    "checkbox": {
+      "label": "Checkboxes",
+      "bucket": "ui"
+    },
+    "cursor": {
+      "label": "Cursors",
+      "bucket": "ui"
+    },
+    "dashboard": {
+      "label": "Dashboards",
+      "bucket": "ui"
+    },
+    "date-picker": {
+      "label": "Date Pickers",
+      "bucket": "ui"
+    },
+    "modal": {
+      "label": "Dialogs / Modals",
+      "bucket": "ui"
+    },
+    "dropdown": {
+      "label": "Dropdowns",
+      "bucket": "ui"
+    },
+    "empty-state": {
+      "label": "Empty States",
+      "bucket": "ui"
+    },
+    "file-tree": {
+      "label": "File Trees",
+      "bucket": "ui"
+    },
+    "upload-download": {
+      "label": "File Uploads",
+      "bucket": "ui"
+    },
+    "form": {
+      "label": "Forms",
+      "bucket": "ui"
+    },
+    "globe": {
+      "label": "Globes",
+      "bucket": "ui"
+    },
+    "grid": {
+      "label": "Grids & Bento",
+      "bucket": "ui"
+    },
+    "icon": {
+      "label": "Icons",
+      "bucket": "ui"
+    },
+    "input": {
+      "label": "Inputs",
+      "bucket": "ui"
+    },
+    "link": {
+      "label": "Links",
+      "bucket": "ui"
+    },
+    "list": {
+      "label": "Lists",
+      "bucket": "ui"
+    },
+    "menu": {
+      "label": "Menus",
+      "bucket": "ui"
+    },
+    "notification": {
+      "label": "Notifications",
+      "bucket": "ui"
+    },
+    "number": {
+      "label": "Numbers",
+      "bucket": "ui"
+    },
+    "onboarding": {
+      "label": "Onboarding",
+      "bucket": "ui"
+    },
+    "pagination": {
+      "label": "Paginations",
+      "bucket": "ui"
+    },
+    "popover": {
+      "label": "Popovers",
+      "bucket": "ui"
+    },
+    "profile": {
+      "label": "Profiles",
+      "bucket": "ui"
+    },
+    "progress": {
+      "label": "Progress",
+      "bucket": "ui"
+    },
+    "radio-group": {
+      "label": "Radio Groups",
+      "bucket": "ui"
+    },
+    "search": {
+      "label": "Search Bars",
+      "bucket": "ui"
+    },
+    "select": {
+      "label": "Selects",
+      "bucket": "ui"
+    },
+    "sidebar": {
+      "label": "Sidebars",
+      "bucket": "ui"
+    },
+    "sign-in": {
+      "label": "Sign Ins",
+      "bucket": "ui"
+    },
+    "sign-up": {
+      "label": "Sign ups",
+      "bucket": "ui"
+    },
+    "slider": {
+      "label": "Sliders",
+      "bucket": "ui"
+    },
+    "spinner": {
+      "label": "Spinner Loaders",
+      "bucket": "ui"
+    },
+    "table": {
+      "label": "Tables",
+      "bucket": "ui"
+    },
+    "tabs": {
+      "label": "Tabs",
+      "bucket": "ui"
+    },
+    "chip": {
+      "label": "Tags",
+      "bucket": "ui"
+    },
+    "textarea": {
+      "label": "Text Areas",
+      "bucket": "ui"
+    },
+    "toast": {
+      "label": "Toasts",
+      "bucket": "ui"
+    },
+    "toggle": {
+      "label": "Toggles",
+      "bucket": "ui"
+    },
+    "tooltip": {
+      "label": "Tooltips",
+      "bucket": "ui"
+    }
+  }
+}
