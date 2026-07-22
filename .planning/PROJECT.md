@@ -1,85 +1,90 @@
-# Component Library Viewer + Clone Skill Extraction
+# galleryshit
 
 ## What This Is
 
-A same-repo product with two tracks: (1) extend the existing **web-clone skill** (`scripts/` + `references/`) so clone jobs can split a site into individual components keyed to `components.md`, and (2) a **display-only Next.js website** with a complex menu covering the full component taxonomy so you can browse and preview extracted components. Cloning is never triggered from the website — the skill/CLI owns clone jobs; the site only reads synced library data.
+A same-repo product with two tracks: (1) a **display-only Next.js gallery** (`src/`) for browsing the full `components.md` taxonomy and previewing extracted components, and (2) a **skill CLI pipeline** (`skills/scripts/` + `references/`) that extracts taxonomy-typed component packages from clone hubs and syncs them into a central library. Cloning never runs from the website — the skill/CLI owns clone, extract, and sync; the site reads library data only.
 
 ## Core Value
 
-You can open the site, navigate the full component menu, and **preview** components that the skill extracted from clones — reliably, without scores or clone UI.
+Open the site, navigate the full component menu, and **preview** components the skill extracted from clones — reliably, without scores or clone UI.
+
+## Current State (v1.0 — shipped 2026-07-22)
+
+**Shipped:**
+- Next.js App Router gallery at repo root (`src/app/`) with 81-id taxonomy sidebar, isolated `/preview/[id]` Route Handler, search + ⌘K palette
+- Offline `extract-components` CLI with Zod-validated closed packages and `needs-review` gate
+- `sync-library` CLI promoting extracts into `library/items/` with idempotent re-sync and catch-all preview assets
+
+**Tech stack:** Next.js 16, React 19, TypeScript 5.9, Tailwind 4 — `galleryshit` package name, `src/` layout only.
+
+**Known gaps (override closeout):**
+- GAL-02: Cross-clone browse grid UI (03-03 not executed)
+- DOC-01/02/03: Skill docs + Next.js-only run path (Phase 4 not started)
+- Phase verification reports never run for Phases 1–2
 
 ## Requirements
 
 ### Validated
 
-- ✓ Website cloning methodology + Playwright probes (`SKILL.md`, `scripts/*`, `references/*`) — existing skill
-- ✓ Complexity assessment / deliverables templates for whole-site clones — existing skill
-- ✓ Component taxonomy list (`components.md`) — existing
+- ✓ Website cloning methodology + Playwright probes (`SKILL.md`, `skills/scripts/*`, `references/*`) — existing skill
+- ✓ Complexity assessment / deliverables templates — existing skill
+- ✓ Component taxonomy (`components.md`) — existing
+- ✓ GAL-01, GAL-03, GAL-04, GAL-05, GAL-06 — Phase 1 — v1.0
+- ✓ EXT-01, EXT-02, EXT-03 — Phase 2 — v1.0
+- ✓ SYN-01, SYN-02 — Phase 3 (partial) — v1.0
 
-### Active
+### Active (next milestone)
 
-- [ ] Skill extracts components from a clone into per-clone folders (typed against `components.md`)
-- [ ] Sync step promotes per-clone component artifacts into a central site library
-- [ ] Display website: complex menu with **all** `components.md` categories and types
-- [ ] Library gallery as primary surface (browse/filter across clones)
-- [ ] Component detail = **preview only** (no scoring, no clone actions)
-- [ ] Skill docs/references updated for component-split workflow (not website-driven)
-- [ ] Post-clone run path is **Next.js** (`npm install && npm run dev`) — not Vite, not `python -m http.server`
+- [ ] GAL-02: Library gallery browses extracted components across clones
+- [ ] DOC-01: `SKILL.md` + `references/` document extract → sync (CLI-owned)
+- [ ] DOC-02: Post-clone run path is Next.js (`npm install && npm run dev`)
+- [ ] DOC-03: Rebuild path scaffolds Next.js (not Vite)
 
 ### Out of Scope
 
-- Component scoring / audit scores — explicitly dropped; preview is enough for v1
-- Clone / recon actions in the website UI — clone stays in skill scripts + CLI
-- Shipping a public multi-user SaaS — personal/local library viewer
-- Auto-generating production design-system packages (npm publish, Storybook deploy) — later if needed
-- Full Commerce / SaaS app cloning as product features — taxonomy may list them; extraction quality for those can lag
-- Vite / CRA / static HTML servers as the default run/dev path for gallery or clone projects
+- Component scoring / audit scores — preview only for v1
+- Clone / recon actions in the website UI — skill/CLI only
+- Public multi-user SaaS / marketplace — personal/local library
+- Auto npm publish / Storybook deploy — wrong maturity for extracts
+- Prop knobs / Controls on raw DOM extracts — extracts are not a React prop API
+- Vite / CRA / static HTML as default run path — Next.js mandate
 
 ## Context
 
-- Built on top of `claude-skill-web-clone`: real-source-first clone methodology, recon/mirror/route/interaction scripts, design-dna for visual/rebrand modes.
-- User wants to **keep cloning** via the skill, but add a **component separation** step in scripts/references, then **browse previews** in a dedicated site.
-- `components.md` is the canonical taxonomy: Inputs, Navigation, Feedback, Data Display, Content, Forms, Marketing Sections, Commerce, SaaS/App, Layouts.
-- Data flow: skill writes **per-clone** component artifacts → **sync** promotes into the site’s library → website reads library only.
-- Stack override (2026-07-18): user rejected Vite research recommendation — gallery + clone “run it” path must be **Next.js** with **latest** package versions at scaffold time (`next@latest`, `react@latest`, etc.). Snapshot at decision: next `16.2.10`, react `19.2.7`, typescript `7.0.2`, tailwindcss `4.3.3`.
+- Built on `galleryshit`: real-source-first clone methodology, recon/mirror/route/interaction scripts, design-dna for visual/rebrand modes.
+- Data flow: skill writes per-clone `COMPONENTS/` → `sync-library` promotes to `library/items/` + `index.json` → gallery reads library.
+- `demo/` Vite app remains a visual reference only — product runtime is Next.js.
+- ~5,600 LOC in `src/`; extract/sync scripts in `skills/scripts/`.
 
 ## Constraints
 
-- **Repo**: Same git repo as the web-clone skill — planning tracks here
+- **Repo**: Same git repo as the web-clone skill
 - **Separation of concerns**: Website = show; Skill = clone + extract + sync
-- **Taxonomy**: Full `components.md` menu in v1 (not a reduced subset)
-- **No scores**: Do not build component scoring into skill or UI for v1
-- **Stack**: Next.js App Router + React + TypeScript + Tailwind — install with `@latest` at scaffold time; no Vite/static-HTML default run path
-- **Skill docs**: `SKILL.md`, `references/deliverables.md`, `init-clone` NOTES template must document `npm run dev` after clone work
+- **Taxonomy**: Full `components.md` menu in v1
+- **No scores**: Do not build component scoring for v1
+- **Stack**: Next.js App Router + React + TypeScript + Tailwind in `src/`
+- **Skill docs**: Must document `npm run dev` after clone work (Phase 4)
 
 ## Key Decisions
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Same repo as web-clone skill | Skill + viewer share taxonomy and artifacts | — Pending |
-| Website display-only (no clone UI) | Clone jobs belong in skill/scripts | — Pending |
-| Full `components.md` complex menu | Need complete catalog while continuing to clone sites | — Pending |
-| Per-clone artifacts + sync to site library | Keep clone hubs honest; site gets a clean library | — Pending |
-| Preview only (no component scores) | Scores not useful yet; preview is the job | — Pending |
-| Library gallery as first screen | Browse reusable pieces across clones | — Pending |
-| Next.js (not Vite/HTML) for gallery + post-clone run | User mandate; pin latest npm versions at scaffold | — Pending |
+| Same repo as web-clone skill | Skill + viewer share taxonomy and artifacts | ✓ Good |
+| Website display-only (no clone UI) | Clone jobs belong in skill/scripts | ✓ Good |
+| Full `components.md` complex menu | Complete catalog while cloning sites | ✓ Good |
+| Per-clone artifacts + sync to site library | Keep clone hubs honest; site gets clean library | ✓ Good |
+| Preview only (no component scores) | Scores not useful yet | ✓ Good |
+| Next.js (not Vite/HTML) for gallery | User mandate | ✓ Good |
+| Preview via Route Handler only | Iframe isolation from gallery chrome | ✓ Good |
+| Cheerio/zod isolated in scripts workspace | Keep root Next deps clean | ✓ Good |
+| Catch-all `[[...asset]]` preview route | Sibling CSS under `/preview/{id}/` | ✓ Good |
+| Override closeout at v1.0 | Ship gallery + extract + sync core; defer browse UX + docs | ⚠️ Revisit in v1.1 |
 
-## Evolution
+## Next Milestone Goals
 
-This document evolves at phase transitions and milestone boundaries.
-
-**After each phase transition** (via `/gsd-transition`):
-1. Requirements invalidated? → Move to Out of Scope with reason
-2. Requirements validated? → Move to Validated with phase reference
-3. New requirements emerged? → Add to Active
-4. Decisions to log? → Add to Key Decisions
-5. "What This Is" still accurate? → Update if drifted
-
-**After each milestone** (via `/gsd:complete-milestone`):
-1. Full review of all sections
-2. Core Value check — still the right priority?
-3. Audit Out of Scope — reasons still valid?
-4. Update Context with current state
+1. Finish **03-03**: cross-clone browse grid with provenance (GAL-02)
+2. Execute **Phase 4**: skill docs + Next.js-only run/rebuild path (DOC-01/02/03)
+3. Run phase verification for Phases 1–2 if verifier enabled
 
 ---
-*Last updated: 2026-07-18 after stack override to Next.js*
+*Last updated: 2026-07-22 after v1.0 milestone (override closeout)*
