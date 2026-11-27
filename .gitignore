@@ -50,3 +50,7 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# serena
+.serena/
+
